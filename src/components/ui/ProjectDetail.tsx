@@ -13,12 +13,12 @@ interface ProjectDetailProps {
 const ProjectDetail = ({ project }: ProjectDetailProps) => {
   // Mapping special CAD projects to their respective HTML viewers
   const CAD_VIEWERS: Record<number, string> = {
-    1: "/AllProjects/Counterpoise Earthing System 3d cad.html",
-    2: "/AllProjects/cad 3d.html",
-    3: "/AllProjects/Solvent Extraction Plant Layout.html",
-    4: "/AllProjects/Portable Lifter.html",
-    5: "/AllProjects/lasttt.html",
-    6: "/AllProjects/Pneumatic Press Attachment 3d.html",
+    1: "/AllProjects/Counterpoise Earthing System 3d cad",
+    2: "/AllProjects/cad 3d",
+    3: "/AllProjects/Solvent Extraction Plant Layout",
+    4: "/AllProjects/Portable Lifter",
+    5: "/AllProjects/lasttt",
+    6: "/AllProjects/Pneumatic Press Attachment 3d",
   };
 
   const isSpecialCAD = !!CAD_VIEWERS[project.id];
